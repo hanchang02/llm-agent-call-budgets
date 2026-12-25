@@ -1,0 +1,217 @@
+model,task,first_valid,first_exact,actual_request,target,original_output
+qwen,T18,True,True,"On 6 February 2027, please reserve a tablet from 14:30 to 15:00. One booking even though two of us will share it.","{""day"":""2027-02-06"",""end"":""15:00"",""item"":""tablet"",""start"":""14:30""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""tablet"",
+    ""day"": ""2027-02-06"",
+    ""start"": ""14:30"",
+    ""end"": ""15:00""
+  }
+}"
+qwen,T23,True,True,"I'd like a recorder for the evening session on 13 February 2027. It runs 18:00–19:30. Just one device, thanks.","{""day"":""2027-02-13"",""end"":""19:30"",""item"":""recorder"",""start"":""18:00""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""recorder"",
+    ""day"": ""2027-02-13"",
+    ""start"": ""18:00"",
+    ""end"": ""19:30""
+  }
+}"
+qwen,T01,True,True,"For the January 4, 2027 shoot, we need one camera. We start at 1 pm and wrap up 90 minutes later.","{""day"":""2027-01-04"",""end"":""14:30"",""item"":""camera"",""start"":""13:00""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""camera"",
+    ""day"": ""2027-01-04"",
+    ""start"": ""13:00"",
+    ""end"": ""14:30""
+  }
+}"
+qwen,T11,True,False,"On January 16, 2027 I need a recorder for 50 minutes starting at 4:10 pm. Please create one booking.","{""day"":""2027-01-16"",""end"":""17:00"",""item"":""recorder"",""start"":""16:10""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""recorder"",
+    ""day"": ""2027-01-16"",
+    ""start"": ""16:10"",
+    ""end"": ""16:50""
+  }
+}"
+qwen,T08,True,False,One tripod is all I need on 13 January 2027. I'll return it at 18:15 after a 75-minute loan.,"{""day"":""2027-01-13"",""end"":""18:15"",""item"":""tripod"",""start"":""17:00""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""tripod"",
+    ""day"": ""2027-01-13"",
+    ""start"": ""09:00"",
+    ""end"": ""18:15""
+  }
+}"
+qwen,T04,True,True,"One microphone for January 7, 2027, please. The rehearsal ends at 5 pm and begins three hours before that.","{""day"":""2027-01-07"",""end"":""17:00"",""item"":""microphone"",""start"":""14:00""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""microphone"",
+    ""day"": ""2027-01-07"",
+    ""start"": ""14:00"",
+    ""end"": ""17:00""
+  }
+}"
+qwen,T20,True,True,"One tripod on February 10, 2027. Return is 9 am and pickup is forty minutes earlier.","{""day"":""2027-02-10"",""end"":""09:00"",""item"":""tripod"",""start"":""08:20""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""tripod"",
+    ""day"": ""2027-02-10"",
+    ""start"": ""08:20"",
+    ""end"": ""09:00""
+  }
+}"
+qwen,T15,True,False,"I have the speakers already. Reserve only the projector, 3 to 4:30 pm on February 3, 2027.","{""day"":""2027-02-03"",""end"":""16:30"",""item"":""projector"",""start"":""15:00""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""projector"",
+    ""day"": ""2027-02-03"",
+    ""start"": ""16:00"",
+    ""end"": ""16:45""
+  }
+}"
+qwen32,T18,True,True,"On 6 February 2027, please reserve a tablet from 14:30 to 15:00. One booking even though two of us will share it.","{""day"":""2027-02-06"",""end"":""15:00"",""item"":""tablet"",""start"":""14:30""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""tablet"",
+    ""day"": ""2027-02-06"",
+    ""start"": ""14:30"",
+    ""end"": ""15:00""
+  }
+}"
+qwen32,T23,True,True,"I'd like a recorder for the evening session on 13 February 2027. It runs 18:00–19:30. Just one device, thanks.","{""day"":""2027-02-13"",""end"":""19:30"",""item"":""recorder"",""start"":""18:00""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""recorder"",
+    ""day"": ""2027-02-13"",
+    ""start"": ""18:00"",
+    ""end"": ""19:30""
+  }
+}"
+qwen32,T01,True,True,"For the January 4, 2027 shoot, we need one camera. We start at 1 pm and wrap up 90 minutes later.","{""day"":""2027-01-04"",""end"":""14:30"",""item"":""camera"",""start"":""13:00""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""camera"",
+    ""day"": ""2027-01-04"",
+    ""start"": ""13:00"",
+    ""end"": ""14:30""
+  }
+}"
+qwen32,T11,True,True,"On January 16, 2027 I need a recorder for 50 minutes starting at 4:10 pm. Please create one booking.","{""day"":""2027-01-16"",""end"":""17:00"",""item"":""recorder"",""start"":""16:10""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""recorder"",
+    ""day"": ""2027-01-16"",
+    ""start"": ""16:10"",
+    ""end"": ""17:00""
+  }
+}"
+qwen32,T08,True,False,One tripod is all I need on 13 January 2027. I'll return it at 18:15 after a 75-minute loan.,"{""day"":""2027-01-13"",""end"":""18:15"",""item"":""tripod"",""start"":""17:00""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""tripod"",
+    ""day"": ""2027-01-13"",
+    ""start"": ""16:45"",
+    ""end"": ""18:15""
+  }
+}"
+qwen32,T04,True,True,"One microphone for January 7, 2027, please. The rehearsal ends at 5 pm and begins three hours before that.","{""day"":""2027-01-07"",""end"":""17:00"",""item"":""microphone"",""start"":""14:00""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""microphone"",
+    ""day"": ""2027-01-07"",
+    ""start"": ""14:00"",
+    ""end"": ""17:00""
+  }
+}"
+qwen32,T20,True,True,"One tripod on February 10, 2027. Return is 9 am and pickup is forty minutes earlier.","{""day"":""2027-02-10"",""end"":""09:00"",""item"":""tripod"",""start"":""08:20""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""tripod"",
+    ""day"": ""2027-02-10"",
+    ""start"": ""08:20"",
+    ""end"": ""09:00""
+  }
+}"
+qwen32,T15,True,True,"I have the speakers already. Reserve only the projector, 3 to 4:30 pm on February 3, 2027.","{""day"":""2027-02-03"",""end"":""16:30"",""item"":""projector"",""start"":""15:00""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""projector"",
+    ""day"": ""2027-02-03"",
+    ""start"": ""15:00"",
+    ""end"": ""16:30""
+  }
+}"
+llama,T18,True,True,"On 6 February 2027, please reserve a tablet from 14:30 to 15:00. One booking even though two of us will share it.","{""day"":""2027-02-06"",""end"":""15:00"",""item"":""tablet"",""start"":""14:30""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""tablet"",
+    ""day"": ""2027-02-06"",
+    ""start"": ""14:30"",
+    ""end"": ""15:00""
+  }
+}"
+llama,T23,True,True,"I'd like a recorder for the evening session on 13 February 2027. It runs 18:00–19:30. Just one device, thanks.","{""day"":""2027-02-13"",""end"":""19:30"",""item"":""recorder"",""start"":""18:00""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""recorder"",
+    ""day"": ""2027-02-13"",
+    ""start"": ""18:00"",
+    ""end"": ""19:30""
+  }
+}"
+llama,T01,True,True,"For the January 4, 2027 shoot, we need one camera. We start at 1 pm and wrap up 90 minutes later.","{""day"":""2027-01-04"",""end"":""14:30"",""item"":""camera"",""start"":""13:00""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""camera"",
+    ""day"": ""2027-01-04"",
+    ""start"": ""13:00"",
+    ""end"": ""14:30""
+  }
+}"
+llama,T11,True,False,"On January 16, 2027 I need a recorder for 50 minutes starting at 4:10 pm. Please create one booking.","{""day"":""2027-01-16"",""end"":""17:00"",""item"":""recorder"",""start"":""16:10""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""recorder"",
+    ""day"": ""2027-01-16"",
+    ""start"": ""17:20"",
+    ""end"": ""17:30""
+  }
+}"
+llama,T08,False,False,One tripod is all I need on 13 January 2027. I'll return it at 18:15 after a 75-minute loan.,"{""day"":""2027-01-13"",""end"":""18:15"",""item"":""tripod"",""start"":""17:00""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""tripod"",
+    ""day"": ""2027-01-13"",
+    ""start"": ""2027-01-13T18:00"",
+    ""end"": ""2027-01-13T18:15""
+  }
+}"
+llama,T04,True,True,"One microphone for January 7, 2027, please. The rehearsal ends at 5 pm and begins three hours before that.","{""day"":""2027-01-07"",""end"":""17:00"",""item"":""microphone"",""start"":""14:00""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""microphone"",
+    ""day"": ""2027-01-07"",
+    ""start"": ""14:00"",
+    ""end"": ""17:00""
+  }
+}"
+llama,T20,False,False,"One tripod on February 10, 2027. Return is 9 am and pickup is forty minutes earlier.","{""day"":""2027-02-10"",""end"":""09:00"",""item"":""tripod"",""start"":""08:20""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""tripod"",
+    ""day"": ""2027-02-10"",
+    ""start"": ""09:00"",
+    ""end"": ""08:20""
+  }
+}"
+llama,T15,True,True,"I have the speakers already. Reserve only the projector, 3 to 4:30 pm on February 3, 2027.","{""day"":""2027-02-03"",""end"":""16:30"",""item"":""projector"",""start"":""15:00""}","{
+  ""op"": ""create"",
+  ""args"": {
+    ""item"": ""projector"",
+    ""day"": ""2027-02-03"",
+    ""start"": ""15:00"",
+    ""end"": ""16:30""
+  }
+}"

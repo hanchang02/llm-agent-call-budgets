@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.jsonl -text
+*.csv -text
+*.json -text
+*.txt -text
+*.svg -text

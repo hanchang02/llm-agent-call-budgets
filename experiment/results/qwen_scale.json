@@ -1,0 +1,32 @@
+{
+  "retry": {
+    "cells": 192,
+    "qwen8_confirmed": 39,
+    "qwen32_confirmed": 48,
+    "difference_pp": 4.7,
+    "paired_request_interval_95_pp": [
+      1.6,
+      8.3
+    ]
+  },
+  "typed": {
+    "cells": 192,
+    "qwen8_confirmed": 49,
+    "qwen32_confirmed": 140,
+    "difference_pp": 47.4,
+    "paired_request_interval_95_pp": [
+      41.7,
+      52.1
+    ]
+  },
+  "bounded": {
+    "cells": 192,
+    "qwen8_confirmed": 158,
+    "qwen32_confirmed": 151,
+    "difference_pp": -3.6,
+    "paired_request_interval_95_pp": [
+      -10.4,
+      3.1
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+model,source,trajectories,logical_model_calls,distinct_prompts,backend_seconds,max_prompt_plus_output,length_stops
+qwen,original,840,1181,851,515.878,483,0
+qwen,supplement,336,411,315,206.978,568,0
+qwen32,original,840,1335,920,1093.748,554,0
+qwen32,supplement,336,633,469,1015.013,568,0
+llama,original,840,1421,997,1017.644,524,0
+llama,supplement,336,696,563,983.602,517,0

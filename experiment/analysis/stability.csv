@@ -1,0 +1,7 @@
+model,budget,n,same_raw_replies,same_tool_trace,same_final_claim,same_strict_score
+qwen,1,48,48,48,48,48
+qwen,2,48,48,48,48,48
+qwen32,1,48,48,48,48,48
+qwen32,2,48,44,44,48,48
+llama,1,48,32,46,46,46
+llama,2,48,36,45,47,47

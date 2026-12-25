@@ -1,0 +1,13 @@
+Inference server: Ollama 0.20.7 on Linux with NVIDIA RTX A5000 GPUs.
+Inference client: Python standard library. See per-model manifest for Python and SQLite versions.
+Offline replay: Python 3.10+; no third-party packages required. Run without Python -O (assertions validate traces).
+Optional figure generation: Matplotlib 3.7.1.
+Decoding: temperature 0, seed 17, num_ctx 2048, num_predict 128; JSON format, think false.
+Model names and exact artifact digests are in observed/{qwen,llama,qwen32}/manifest.json.
+Observed serial study-driver wall time: Qwen3 8B 519 seconds, Llama 3.1 8B 1021 seconds, Qwen3 32B 1097 seconds (840 trajectories each).
+The 32B inference process used the same Ollama release with weights distributed across available A5000 GPUs. Hardware placement differs across runs.
+No network is required to score and replay the archived experiment.
+
+Exploratory run on 2026-12-15. The same Ollama server version and artifact digests were used.
+Client runtime and SQLite versions are in supplement/*/manifest.json. The backend used partial CPU offload and RTX A5000 GPUs, with a separate multi-GPU worker for Qwen3-32B.
+Backend durations include loading costs. Work was concurrent across workers. See analysis/runtime.csv.

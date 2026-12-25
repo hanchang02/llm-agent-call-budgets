@@ -1,0 +1,8 @@
+agent.py -text
+study.py -text
+reservations.py -text
+tasks.json -text
+DESIGN.md -text
+extensions.py -text
+*.png binary
+*.pdf binary

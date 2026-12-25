@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+/A4_Replay.html
+/experiment/fresh/
+/experiment/fresh_results/
+/experiment/local_run/

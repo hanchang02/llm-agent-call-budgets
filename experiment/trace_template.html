@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>A4 · Agent recovery replay</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#192730;--paper:#f6f6f3;--rule:#d8dddf;--plum:#4c285f;--teal:#05685e}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 "Segoe UI",system-ui,"Microsoft YaHei",sans-serif}main{max-width:1410px;padding:24px 32px 54px;margin:auto}
+header{border-top:4px solid var(--plum);display:flex;justify-content:space-between;align-items:center;padding:18px 0 14px}
+h1,h2,h3,p{margin:0}h1{font-size:26px;color:var(--plum);letter-spacing:.02em}
+small,label,footer,.meta{color:#526269;font-size:13px}#filters{display:grid;grid-template-columns:1.2fr 1fr .65fr .8fr 1.35fr 1fr;gap:12px;padding-bottom:15px}
+label{font-weight:600;min-width:0}button,select{font:inherit;font-weight:500;background:white;border:1px solid #b3bec2;border-radius:5px;padding:7px 10px;cursor:pointer;color:#1c2932}
+select{display:block;width:100%;margin-top:5px;font-size:14px}
+button:disabled,select:disabled{opacity:.57;cursor:default}button:not(:disabled):hover{border-color:var(--plum)}
+button:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #5d8cce}#request{padding:12px 18px 13px;border-left:4px solid var(--plum);background:#fff;font:18px/1.45 Georgia,serif}
+#mode{margin-top:12px;color:#35494f;font-size:14px}
+nav{margin:12px 0;display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+nav button{font-size:14px;padding:5px 14px}#next{background:var(--teal);color:white}#step{margin-left:auto;color:#526269}
+#panels{display:grid;gap:16px;align-items:start}article{min-width:0;border-top:3px solid var(--plum);background:white;padding:16px 19px 19px}article:nth-child(2){border-top-color:var(--teal)}
+h2{font-size:18px;line-height:1.35;margin-bottom:5px}h3{font-size:14px;color:var(--plum);margin-bottom:4px}
+.line{margin:12px 0 0;border-top:1px solid var(--rule);padding-top:10px}
+code,pre{font:13px/1.45 Consolas,"Courier New",monospace;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:2}
+pre{background:#f3f5f5;padding:10px;margin:4px 0 8px}
+summary{font-size:14px;color:#205b78;cursor:pointer;margin-top:5px}
+.status{font-size:15px;font-weight:600;margin-bottom:3px}.ok{color:var(--teal)}.bad{color:#a34918}
+.result{margin-top:14px;background:#eef5f3;padding:12px 14px}.result.fail{background:#fff3e8}
+.result p{font-size:14px}.stage{font-weight:600;color:var(--plum);margin-top:6px}
+.dim{color:#516669}.flag{color:#993b12;font-weight:600}
+footer{margin-top:16px;border-top:1px solid var(--rule);padding-top:10px}
+@media(max-width:1100px){#filters{grid-template-columns:repeat(3,1fr)}main{padding:18px}#panels.three{grid-template-columns:1fr!important}}
+@media(max-width:740px){#filters{grid-template-columns:repeat(2,1fr)}#panels{grid-template-columns:1fr!important}header{display:block}main{padding:12px}h1{font-size:22px}#step{width:100%}}
+</style>
+<main>
+<header><h1>Agent recovery replay</h1><small id="total"></small></header>
+<div id="filters">
+<label>Comparison<select id="view"></select></label>
+<label>Model<select id="model"></select></label>
+<label>Request<select id="task"></select></label>
+<label>Tool budget<select id="budget"></select></label>
+<label>Fault<select id="fault"></select></label>
+<label>Policy<select id="policy"></select></label>
+</div>
+<div id="request"></div><p id="mode"></p>
+<nav><button id="reset">First attempt</button><button id="back">Back</button><button id="next">Next</button><button id="end">Show all steps</button><span id="step"></span></nav>
+<div id="panels"></div>
+<footer>The tool budget starts after the first write attempt. The model has one more call than the tool budget, including the final reply. Writes are immediately visible and repeated writes can create duplicates. All tasks are synthetic. This offline viewer uses recorded model replies and tool calls.</footer>
+</main>
+<script id="archive" type="application/json">%%INDEX%%</script>
+<script>
+const D=JSON.parse(document.getElementById("archive").textContent);
+const $=id=>document.getElementById(id);
+const V=id=>$(id).value;
+const tags={qwen:"Qwen3-8B",qwen32:"Qwen3-32B",llama:"Llama 3.1-8B"};
+const views={pair:"Paired timeouts",policy:"Three policies",word:"Prompt wording",gate:"After lookup",third:"Retry limits",rate:"Rate limit",model_start:"Model first write"};
+const faults={timeout_before:"Timeout before write",timeout_after:"Timeout after write",rate_limit:"Rate limit",invalid_argument:"Missing end time",clean:"Clean control"};
+const policies={retry:"Plain retry",typed:"Typed feedback",bounded:"Bounded repair"};
+const sources={model:"Model",shared_draft:"Shared first write",model_start:"Model first write",policy:"Python policy"};
+const steps={first:"First write",decide:"Choose action",report:"Report",correct:"Repair arguments"};
+const snap={one:"One correct record",none:"No record",multiple:"Multiple records",wrong:"One wrong record",unknown:"Unknown",invalid:"Invalid output"};
+let level=99,columns=[],limit=0;
+function node(parent,tag,txt,cls=""){let n=document.createElement(tag);n.className=cls;n.textContent=txt;parent.append(n);return n}
+function options(id,obj,pref=null){const s=$(id),old=pref||s.value;s.replaceChildren();for(const [val,txt] of Object.entries(obj)){let o=node(s,"option",txt);o.value=val}if(Object.hasOwn(obj,old))s.value=old;s.disabled=s.options.length<=1}
+function panel(title,arm,p,b,f){
+ const key=[V("model"),arm,V("task"),p,b,f].join("/");
+ const r=D.rows[key];if(!r)throw Error("Missing "+key);
+ columns.push({title,arm,p,b,f,r});
+}
+function choose(){
+ let v=V("view"),ms=v==="model_start";
+ let selection=Object.entries(D.tasks).filter(([k,t])=>!ms||Object.hasOwn(D.rows,[V("model"),"model_start",k,"typed",2,"clean"].join("/")));
+ options("task",Object.fromEntries(selection.map(([k,t])=>[k,k+" · "+t.goal.item])));
+ options("budget",v==="rate"?{3:"3"}:v==="third"?{all:"1 / 2 / 3"}:ms||v==="gate"?{2:"2"}:{1:"1",2:"2"},V("budget")==="all"||V("budget")==="3"?"2":V("budget"));
+ options("fault",v==="pair"?{both:"Both timeouts"}:v==="rate"?{rate_limit:"Rate limit"}:v==="gate"||v==="word"?Object.fromEntries(Object.entries(faults).slice(0,2)):v==="third"?Object.fromEntries(Object.entries(faults).slice(0,4)):faults);
+ options("policy",v==="pair"?policies:v==="third"?{retry:policies.retry}:v==="word"?{typed:policies.typed}:{all:"All policies"},V("policy")==="all"?"typed":V("policy"));
+ const b=+V("budget"),p=V("policy"),f=V("fault");
+ columns=[];
+ if(v==="pair")for(let x of ["timeout_before","timeout_after"])panel(faults[x],"original",p,b,x);
+ if(["policy","rate","model_start"].includes(v))for(let x of Object.keys(policies))panel(policies[x],ms?"model_start":v==="rate"?"third":"original",x,b,f);
+ if(v==="word"){panel("Repeated baseline","repeat","typed",b,f);panel("Explicit budget","explicit","typed",b,f)}
+ if(v==="third")for(let n=1;n<=3;n++)panel("Budget "+n,n===3?"third":"original","retry",n,f);
+ if(v==="gate"){panel("Typed feedback","original","typed",2,f);panel("Switch after lookup","after_lookup","typed",2,f);panel("Bounded repair","original","bounded",2,f)}
+ $("request").textContent=D.tasks[V("task")].request;
+ $("mode").textContent=({pair:"The first tool replies are identical. The model sees neither the fault label nor the database.",policy:"All three policies start with the same write attempt. Success requires exactly one correct record and an accurate final reply.",word:"The second prompt adds one sentence before each decision. “Reporting your final claim is free and does not consume a tool call.”",gate:"Replay preserves the first model decision and switches to the rule only after a lookup. Switching can also change the final prompt.",third:"Budgets one and two come from the main experiment. Budget three uses additional inference. Plain retry stops on a successful receipt.",rate:"The rate limit lasts three virtual time units. A tool can wait for the delay indicated in the error.",model_start:"On eight preselected tasks the model wrote the initial arguments. Validation may fail before a scheduled fault occurs."}[v]);
+ limit=Math.max(...columns.map(c=>c.r.h.length+1));
+ level=limit;paint();
+}
+function details(parent,label,txt){const d=node(parent,"details","");node(d,"summary",label);node(d,"pre",txt);return d}
+function call(parent,c){
+ let [n,mode,id,raw,inp,out]=c;let [key,msg]=D.pool[id];
+ const d=node(parent,"details","");
+ node(d,"summary","Model call · "+steps[mode]+" · "+inp+" + "+out+" tokens");
+ node(d,"h3","System");node(d,"pre",mode==="first"?D.initial_system:D.system);
+ node(d,"h3","User");node(d,"pre",msg);node(d,"h3","Raw reply");node(d,"pre",raw);
+ details(d,"Prompt key",key);
+}
+function display(parent,c){
+ const {r,title,b,arm}=c;let a=node(parent,"article","");
+ node(a,"h2",title);
+ node(a,"p","Tool cap "+(b+1)+" including first attempt · Recovery model cap "+(b+1),"meta");
+ if(r.triggered===false)node(a,"p","Invalid initial arguments prevented the scheduled fault.","flag");
+ if(arm==="after_lookup"&&level>=2)node(a,"p",r.switched?"The model checked first. The rule took over.":"The model did not check first. The rule stayed inactive.","dim");
+ r.h.forEach((h,i)=>{
+  if(i>=level)return;
+  const step=node(a,"div","","line");
+  node(step,"h3",(i+1)+"　"+sources[h.source]+" · "+h.action.op);
+  for(const cc of r.c.filter(z=>z[0]===i))call(step,cc);
+  if(h.source==="policy")node(step,"p","Python chose this action without a model call.","meta");
+  node(step,"p","Tool input","meta");node(step,"pre",JSON.stringify(h.action));
+  node(step,"p","Tool result","meta");node(step,"pre",JSON.stringify(h.observation));
+ });
+ if(level>r.h.length){
+  for(const cc of r.c.filter(z=>z[0]===r.h.length))call(a,cc);
+  const result=node(a,"section","","result"+(r.s.strict_success?"":" fail"));
+  node(result,"div",r.s.strict_success?"Strict success":"Failed","status "+(r.s.strict_success?"ok":"bad"));
+  node(result,"p","Database · "+snap[r.s.actual]);node(result,"p","Claim · "+r.claim+" · "+snap[r.claim]);
+  if(r.s.false_success)node(result,"p","False success","flag");
+  if(r.s.duplicate)node(result,"p","Duplicate record","flag");
+  if(r.s.wrong_write)node(result,"p","Incorrect fields","flag");
+  details(result,"Compare rows with target",JSON.stringify({target:D.tasks[V("task")].goal,rows:r.rows},null,2));
+  node(result,"p",r.h.length+" tool calls, "+r.c.length+" model calls, "+r.c.reduce((n,x)=>n+x[4]+x[5],0)+" tokens","meta")
+ }
+}
+function paint(){
+ let P=$("panels");P.replaceChildren();P.style.gridTemplateColumns="repeat("+columns.length+", minmax(0,1fr))";P.className=columns.length===3?"three":"";
+ for(let c of columns)display(P,c);
+ $("step").textContent=level===limit?"All steps":"Step "+level+" of "+limit;
+ $("reset").disabled=$("back").disabled=level===1;
+ $("end").disabled=$("next").disabled=level===limit;
+}
+options("view",views);options("model",tags,"qwen32");options("budget",{2:"2"});options("policy",policies,"typed");
+$("filters").addEventListener("change",choose);
+$("reset").onclick=()=>{level=1;paint()};$("back").onclick=()=>{level--;paint()};$("next").onclick=()=>{level++;paint()};$("end").onclick=()=>{level=limit;paint()};
+$("total").textContent="MDS5110 / A4 · "+Object.keys(D.rows).length.toLocaleString()+" saved traces";
+const bookmark=new URLSearchParams(location.hash.slice(1));
+for(const id of ["model","view","policy"]){
+ if(Array.from($(id).options).some(x=>x.value===bookmark.get(id)))$(id).value=bookmark.get(id);
+}
+choose();
+for(const id of ["task","fault","budget"]){
+ if(Array.from($(id).options).some(x=>x.value===bookmark.get(id)))$(id).value=bookmark.get(id);
+}
+choose();
+</script></html>

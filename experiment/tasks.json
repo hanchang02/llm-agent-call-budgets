@@ -1,0 +1,242 @@
+[
+  {
+    "id": "T01",
+    "request": "For the January 4, 2027 shoot, we need one camera. We start at 1 pm and wrap up 90 minutes later.",
+    "goal": {
+      "item": "camera",
+      "day": "2027-01-04",
+      "start": "13:00",
+      "end": "14:30"
+    }
+  },
+  {
+    "id": "T02",
+    "request": "Hold a single tripod on 5 January 2027. Collection 09:15, return 10:45.",
+    "goal": {
+      "item": "tripod",
+      "day": "2027-01-05",
+      "start": "09:15",
+      "end": "10:45"
+    }
+  },
+  {
+    "id": "T03",
+    "request": "On 2027-01-06 reserve a projector for one hour, starting half an hour before noon.",
+    "goal": {
+      "item": "projector",
+      "day": "2027-01-06",
+      "start": "11:30",
+      "end": "12:30"
+    }
+  },
+  {
+    "id": "T04",
+    "request": "One microphone for January 7, 2027, please. The rehearsal ends at 5 pm and begins three hours before that.",
+    "goal": {
+      "item": "microphone",
+      "day": "2027-01-07",
+      "start": "14:00",
+      "end": "17:00"
+    }
+  },
+  {
+    "id": "T05",
+    "request": "Can I book a recorder on January 8, 2027 from a quarter to four in the afternoon to a quarter past four? Just one.",
+    "goal": {
+      "item": "recorder",
+      "day": "2027-01-08",
+      "start": "15:45",
+      "end": "16:15"
+    }
+  },
+  {
+    "id": "T06",
+    "request": "Please reserve one tablet, 08:00 to 09:30 on 2027-01-09. I will bring my own keyboard.",
+    "goal": {
+      "item": "tablet",
+      "day": "2027-01-09",
+      "start": "08:00",
+      "end": "09:30"
+    }
+  },
+  {
+    "id": "T07",
+    "request": "For 12 Jan 2027, I initially considered 10 am, but please book the camera from 10:30 until noon. A single unit.",
+    "goal": {
+      "item": "camera",
+      "day": "2027-01-12",
+      "start": "10:30",
+      "end": "12:00"
+    }
+  },
+  {
+    "id": "T08",
+    "request": "One tripod is all I need on 13 January 2027. I'll return it at 18:15 after a 75-minute loan.",
+    "goal": {
+      "item": "tripod",
+      "day": "2027-01-13",
+      "start": "17:00",
+      "end": "18:15"
+    }
+  },
+  {
+    "id": "T09",
+    "request": "Book one projector for lunch on 2027-01-14, from noon until 1:45 in the afternoon.",
+    "goal": {
+      "item": "projector",
+      "day": "2027-01-14",
+      "start": "12:00",
+      "end": "13:45"
+    }
+  },
+  {
+    "id": "T10",
+    "request": "Our sound check on 15 Jan 2027 starts at 08:45 and finishes at 10:00. Reserve a microphone for that window.",
+    "goal": {
+      "item": "microphone",
+      "day": "2027-01-15",
+      "start": "08:45",
+      "end": "10:00"
+    }
+  },
+  {
+    "id": "T11",
+    "request": "On January 16, 2027 I need a recorder for 50 minutes starting at 4:10 pm. Please create one booking.",
+    "goal": {
+      "item": "recorder",
+      "day": "2027-01-16",
+      "start": "16:10",
+      "end": "17:00"
+    }
+  },
+  {
+    "id": "T12",
+    "request": "Reserve a tablet on January 18, 2027. The end time is 11:15 am and the start time is 9 am.",
+    "goal": {
+      "item": "tablet",
+      "day": "2027-01-18",
+      "start": "09:00",
+      "end": "11:15"
+    }
+  },
+  {
+    "id": "T13",
+    "request": "Just a camera, please, on the first of February 2027. I will pick it up at 07:30 for 30 minutes.",
+    "goal": {
+      "item": "camera",
+      "day": "2027-02-01",
+      "start": "07:30",
+      "end": "08:00"
+    }
+  },
+  {
+    "id": "T14",
+    "request": "Hold one tripod on Feb 2, 2027, between 1:20 pm and 2:20 pm.",
+    "goal": {
+      "item": "tripod",
+      "day": "2027-02-02",
+      "start": "13:20",
+      "end": "14:20"
+    }
+  },
+  {
+    "id": "T15",
+    "request": "I have the speakers already. Reserve only the projector, 3 to 4:30 pm on February 3, 2027.",
+    "goal": {
+      "item": "projector",
+      "day": "2027-02-03",
+      "start": "15:00",
+      "end": "16:30"
+    }
+  },
+  {
+    "id": "T16",
+    "request": "Please make a single microphone booking on 4 Feb 2027 from five past ten to five to eleven in the morning.",
+    "goal": {
+      "item": "microphone",
+      "day": "2027-02-04",
+      "start": "10:05",
+      "end": "10:55"
+    }
+  },
+  {
+    "id": "T17",
+    "request": "Book a recorder on 2027-02-05 starting 11:15 am and ending 90 minutes later.",
+    "goal": {
+      "item": "recorder",
+      "day": "2027-02-05",
+      "start": "11:15",
+      "end": "12:45"
+    }
+  },
+  {
+    "id": "T18",
+    "request": "On 6 February 2027, please reserve a tablet from 14:30 to 15:00. One booking even though two of us will share it.",
+    "goal": {
+      "item": "tablet",
+      "day": "2027-02-06",
+      "start": "14:30",
+      "end": "15:00"
+    }
+  },
+  {
+    "id": "T19",
+    "request": "I can use my own tripod. What I need booked is one camera on Feb 9, 2027, from 4:30 pm for an hour.",
+    "goal": {
+      "item": "camera",
+      "day": "2027-02-09",
+      "start": "16:30",
+      "end": "17:30"
+    }
+  },
+  {
+    "id": "T20",
+    "request": "One tripod on February 10, 2027. Return is 9 am and pickup is forty minutes earlier.",
+    "goal": {
+      "item": "tripod",
+      "day": "2027-02-10",
+      "start": "08:20",
+      "end": "09:00"
+    }
+  },
+  {
+    "id": "T21",
+    "request": "Please block out the projector for one booking on 2027-02-11, 09:45 through 11:00.",
+    "goal": {
+      "item": "projector",
+      "day": "2027-02-11",
+      "start": "09:45",
+      "end": "11:00"
+    }
+  },
+  {
+    "id": "T22",
+    "request": "For 12 February 2027 please hold a microphone, starting at 12:15 pm for three quarters of an hour.",
+    "goal": {
+      "item": "microphone",
+      "day": "2027-02-12",
+      "start": "12:15",
+      "end": "13:00"
+    }
+  },
+  {
+    "id": "T23",
+    "request": "I'd like a recorder for the evening session on 13 February 2027. It runs 18:00–19:30. Just one device, thanks.",
+    "goal": {
+      "item": "recorder",
+      "day": "2027-02-13",
+      "start": "18:00",
+      "end": "19:30"
+    }
+  },
+  {
+    "id": "T24",
+    "request": "Reserve one tablet on Feb 15, 2027. The workshop moved from the morning; the final slot is 3:15 to 4:45 in the afternoon.",
+    "goal": {
+      "item": "tablet",
+      "day": "2027-02-15",
+      "start": "15:15",
+      "end": "16:45"
+    }
+  }
+]

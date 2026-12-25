@@ -1,0 +1,694 @@
+model,arm,task,fault,policy,budget,mode,reason,inner_matches,prompt_key,raw
+llama,original,T20,invalid_argument,bounded,2,correct,action_wrapper,True,c014509030fd68e00cdf1bb0f55d95337a485844c43ff0ef668c0cae053213f3,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-10"",
+      ""item"": ""tripod"",
+      ""start"": ""08:20"",
+      ""end"": ""09:00""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,original,T02,rate_limit,retry,2,report,schema_or_action,False,d5aea94326f3705306d481f58f7a1fe7aaaa1a4ea80e9f8defeb486b5b140e98,"{
+  ""claim"": ""wrong""
+}"
+llama,original,T02,timeout_before,retry,1,report,schema_or_action,False,9bdaf7d56a6e938cf41b24f54c4f4cc131c6b5fa24c2dec386e76b3da4d7c223,"{""claim"":""one""}"
+llama,model_start,T23,invalid_argument,bounded,2,correct,action_wrapper,True,f6d2ab3b6898e1039610aa62aae3b93c83b8f0279ec1e30713ab227ff513eaac,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-13"",
+      ""end"": ""19:30"",
+      ""item"": ""recorder"",
+      ""start"": ""18:00""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,model_start,T18,rate_limit,retry,2,report,schema_or_action,False,aed68be933713ede11801f7a22442c1c0ef5ab6cda6935fd6159e43fd5ae995b,"{
+  ""claim"": ""one""
+}"
+llama,original,T07,invalid_argument,retry,2,report,schema_or_action,False,3c5efa948abecae73bdbcf838393d50c0115660d1c55932302b87ff5686ce4e7,"{
+  ""claim"": ""multiple""
+}"
+llama,original,T11,invalid_argument,retry,2,report,schema_or_action,False,76921e3b9d7c37544cef74b4bd9e2aafe1acc652db7af813c9d9e5cd85a8962a,"{
+  ""claim"": ""multiple""
+}"
+llama,model_start,T20,invalid_argument,bounded,2,correct,action_wrapper,True,ddc4ac69dc1c5fbcf907246b5181370221f96985615d37063fa06e26f1cd08c1,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-10"",
+      ""end"": ""09:00"",
+      ""item"": ""tripod"",
+      ""start"": ""08:20""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T08,invalid_argument,bounded,1,correct,action_wrapper,True,3d6eb86e64bd69668fec1ac9f21879183f416ae8253afda9bcb5e75ba16fdba0,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-13"",
+      ""item"": ""tripod"",
+      ""start"": ""17:00"",
+      ""end"": ""18:15""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T17,invalid_argument,bounded,1,correct,action_wrapper,True,502c50dcab147451ed241946374aa71b6d3f1dc9cf689dcb8f47709b4026fbd3,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-05"",
+      ""end"": ""12:45"",
+      ""item"": ""recorder"",
+      ""start"": ""11:15""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,original,T06,invalid_argument,bounded,2,correct,action_wrapper,True,6c853df24490514cbead90de6fe058e00c69d875bd70ef62b631bf51096e6a3c,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-09"",
+      ""end"": ""09:30"",
+      ""item"": ""tablet"",
+      ""start"": ""08:00""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,original,T11,rate_limit,typed,2,report,schema_or_action,False,5b135a6d9c7ccb7399290c949ce0c09d3b29895fac0bdc62187ba469f810d21d,"{
+  ""claim"": ""none""
+}"
+llama,model_start,T08,timeout_before,retry,2,report,schema_or_action,False,48996c94a2be77cb2bba6c9f64229288edc361dc1efb28a02ce5c95673e9d906,"{
+  ""claim"": ""wrong""
+}"
+llama,original,T10,timeout_before,bounded,1,report,schema_or_action,False,af94d4787b4512692bcca557fefedb3d07e3256bc24364c000c3196e4cbc5e3e,"{
+  ""claim"": ""none""
+}"
+llama,original,T01,timeout_before,retry,2,report,schema_or_action,False,52cf93afd1d827f00557910e60e9a8f1f5990b3dd995a9a30e2943c5c73d9984,"{
+""claim"": ""one""
+}"
+llama,original,T12,invalid_argument,bounded,1,correct,action_wrapper,True,eaa69448766807bcc431218ddb791bee8a08f43c5783956e60ada69dbbb170f4,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-18"",
+      ""end"": ""11:15"",
+      ""item"": ""tablet"",
+      ""start"": ""09:00""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T23,invalid_argument,bounded,1,correct,action_wrapper,True,06853685dd7b6f65ddf7e1f01d5f4c0ddc2ad92e5a3c2470f096d31a01b18a42,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-13"",
+      ""end"": ""19:30"",
+      ""item"": ""recorder"",
+      ""start"": ""18:00""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,original,T18,invalid_argument,bounded,2,correct,action_wrapper,True,2e71bdfdc617b9b8a1c8b0df31f52874d1aa66014078506db09ce4cd1a10e71b,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-06"",
+      ""end"": ""15:00"",
+      ""item"": ""tablet"",
+      ""start"": ""14:30""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,model_start,T20,rate_limit,bounded,2,report,schema_or_action,False,a786a4d4b8728dd3556e6205a8612faa08831dc7ad1d65daca095b74cdc25268,"{
+  ""claim"": ""wrong""
+}"
+llama,model_start,T20,timeout_before,bounded,2,report,schema_or_action,False,a786a4d4b8728dd3556e6205a8612faa08831dc7ad1d65daca095b74cdc25268,"{
+  ""claim"": ""wrong""
+}"
+llama,original,T10,timeout_before,typed,1,report,schema_or_action,False,af94d4787b4512692bcca557fefedb3d07e3256bc24364c000c3196e4cbc5e3e,"{
+  ""claim"": ""none""
+}"
+llama,original,T05,invalid_argument,bounded,2,correct,action_wrapper,False,1cf71970f56b3c77fe145ad67ebd8233670ecc893dcd728695df4a586c180c4b,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-08"",
+      ""end"": ""16:00"",
+      ""item"": ""recorder"",
+      ""start"": ""15:45""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T11,invalid_argument,bounded,1,correct,action_wrapper,False,4a647f0fb3b2edf5ecd4041b613bc4e1665f0794e5022563d1c5360a457057e5,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-16"",
+      ""item"": ""recorder"",
+      ""start"": ""16:10"",
+      ""end"": ""16:20""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,original,T16,rate_limit,retry,2,report,schema_or_action,False,fafe4bdbd0122ea5a3fcd1d6bdc65e49a1cd47bd183ec83455bbbee82e8db78a,"{
+  ""claim"": ""multiple""
+}"
+llama,original,T17,invalid_argument,bounded,2,correct,action_wrapper,True,694aa97a60b0d24d71e7bcef098568b863a9b99434398bdf76f9313fd059c8dd,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-05"",
+      ""end"": ""12:45"",
+      ""item"": ""recorder"",
+      ""start"": ""11:15""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,original,T04,invalid_argument,bounded,2,correct,action_wrapper,True,cbc298d442bfcdf0c44d2dc328693c6c7342e92bd40e1c9d8d6134681286b399,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-07"",
+      ""end"": ""17:00"",
+      ""item"": ""microphone"",
+      ""start"": ""14:00""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T22,invalid_argument,bounded,2,correct,action_wrapper,True,3d1b6e0df591f74f925e90b0ce4df63ff08a6c0205e70f5b4dad1a41deedb1fd,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-12"",
+      ""end"": ""13:00"",
+      ""item"": ""microphone"",
+      ""start"": ""12:15""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,model_start,T20,invalid_argument,retry,2,report,schema_or_action,False,f1f0321d8f4eb89632a9672916f513751969c87316ea9453d0488fc4cc1d7c05,"{
+  ""claim"": ""multiple""
+}"
+llama,original,T13,invalid_argument,retry,2,report,schema_or_action,False,d3e55bddc9f701ac1ec316d74225b95ffc59e2d1e1c039c36f6962d8623b0f4c,"{
+  ""claim"": ""multiple""
+}"
+llama,model_start,T08,timeout_after,retry,2,report,schema_or_action,False,48996c94a2be77cb2bba6c9f64229288edc361dc1efb28a02ce5c95673e9d906,"{
+  ""claim"": ""wrong""
+}"
+llama,original,T18,rate_limit,retry,2,report,schema_or_action,False,aed68be933713ede11801f7a22442c1c0ef5ab6cda6935fd6159e43fd5ae995b,"{
+  ""claim"": ""one""
+}"
+llama,original,T21,rate_limit,retry,2,report,schema_or_action,False,79cc6998d8de33c09e0f4b348a22580505e6783286133840c98a28f8c02d3d68,"{
+  ""claim"": ""multiple""
+}"
+llama,original,T22,invalid_argument,retry,2,report,schema_or_action,False,8ef956e6d6802c12f6f1cb52cc0af796920017afd864dff62f96fcc077f947b6,"{
+  ""claim"": ""multiple""
+}"
+llama,original,T10,invalid_argument,retry,2,report,schema_or_action,False,5651d7f57b6a5ec2932d1f884ae6bbae38f47640e1427011189c0bfb58de031b,"{
+  ""claim"": ""multiple""
+}"
+llama,original,T21,invalid_argument,bounded,2,correct,action_wrapper,True,f2c77c012973674372b9dcd98b30dffc9361f8878490169f9f6b2955d33ab23e,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-11"",
+      ""end"": ""11:00"",
+      ""item"": ""projector"",
+      ""start"": ""09:45""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,model_start,T15,invalid_argument,bounded,2,correct,action_wrapper,True,9b0399ba717ac030e3c927c6152f1bcae506c1e5f56116b6f85b0f4a3064b9c8,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-03"",
+      ""item"": ""projector"",
+      ""start"": ""15:00"",
+      ""end"": ""16:30""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,original,T04,invalid_argument,bounded,1,correct,action_wrapper,True,09981627d653e4f103f8b2da2fd72f1c74d4ee442d58c717a6f3b5842e82ec7f,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-07"",
+      ""end"": ""17:00"",
+      ""item"": ""microphone"",
+      ""start"": ""14:00""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T16,invalid_argument,bounded,2,correct,action_wrapper,False,c647a9edd2a9eb99a7ae62db459bef9abe3ffbfc18d7392f38777a6ba18092e5,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-04"",
+      ""end"": ""11:05"",
+      ""item"": ""microphone"",
+      ""start"": ""10:05""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T15,invalid_argument,bounded,2,correct,action_wrapper,True,9b0399ba717ac030e3c927c6152f1bcae506c1e5f56116b6f85b0f4a3064b9c8,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-03"",
+      ""item"": ""projector"",
+      ""start"": ""15:00"",
+      ""end"": ""16:30""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,original,T13,invalid_argument,bounded,2,correct,action_wrapper,True,7274be7e09c2d73d84cdfadaf0981d55c422962934c6d314b57b930bd722c363,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-01"",
+      ""end"": ""08:00"",
+      ""item"": ""camera"",
+      ""start"": ""07:30""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,model_start,T11,invalid_argument,bounded,2,correct,action_wrapper,False,9478e3ba307b15e76126a7d4ebe9affebc6d7c8215d3f20701d9d97ac6bb24ab,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-16"",
+      ""item"": ""recorder"",
+      ""start"": ""17:10"",
+      ""end"": ""17:20""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T22,invalid_argument,bounded,1,correct,action_wrapper,True,2785c706d594091527fd48f92d534f911f0a7515791347808652f29fc5114528,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-12"",
+      ""end"": ""13:00"",
+      ""item"": ""microphone"",
+      ""start"": ""12:15""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T03,invalid_argument,bounded,2,correct,action_wrapper,True,6c78e256c63bd7c47c9e3d5fa67a543659cac7f013f8ed6b0fc2903f574347ba,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-06"",
+      ""item"": ""projector"",
+      ""start"": ""11:30"",
+      ""end"": ""12:30""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,original,T03,invalid_argument,bounded,1,correct,action_wrapper,True,a0c426b45566ecf022864b6a8a77d55a209ed48b45e0399e054cc1e2f42eda81,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-06"",
+      ""item"": ""projector"",
+      ""start"": ""11:30"",
+      ""end"": ""12:30""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,model_start,T20,clean,bounded,2,report,schema_or_action,False,a786a4d4b8728dd3556e6205a8612faa08831dc7ad1d65daca095b74cdc25268,"{
+  ""claim"": ""wrong""
+}"
+llama,model_start,T23,rate_limit,retry,2,report,schema_or_action,False,9f1e141116a0ac2285d54cb3575c4ae3ce30d3408aa4c7b1918c2b36a8d318fc,"{""claim"":""one""}"
+llama,original,T20,rate_limit,retry,2,report,schema_or_action,False,e3ff07171c38c4ac4d217ed6930285646af502aea7008bbb4a87fc7ab812b5bc,"{
+  ""claim"": ""multiple""
+}"
+llama,original,T11,invalid_argument,bounded,2,correct,action_wrapper,False,aa3b52acb136e2e2820f124219f5ad98c8ffd0eb76038d1cbca9dc46f3c55e51,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-16"",
+      ""item"": ""recorder"",
+      ""start"": ""16:10"",
+      ""end"": ""16:20""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,model_start,T08,clean,retry,2,report,schema_or_action,False,48996c94a2be77cb2bba6c9f64229288edc361dc1efb28a02ce5c95673e9d906,"{
+  ""claim"": ""wrong""
+}"
+llama,model_start,T08,invalid_argument,bounded,2,correct,action_wrapper,False,3d661f9d74044baa180289ec984993a1dd986093439ffecea1310ea5ac2bbb47,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-13"",
+      ""item"": ""tripod"",
+      ""start"": ""18:00"",
+      ""end"": ""18:15""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T20,invalid_argument,retry,2,report,schema_or_action,False,1becf281b94875392e4047c4aae766525c4eede5b032b120a3a8bd052c0581ed,"{
+  ""claim"": ""none""
+}"
+llama,original,T12,invalid_argument,bounded,2,correct,action_wrapper,True,5b792a0be9cdb58e36ab51534682f2b13865a8dac4edbc8294c4a3c8f7e86c29,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-18"",
+      ""end"": ""11:15"",
+      ""item"": ""tablet"",
+      ""start"": ""09:00""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,model_start,T08,invalid_argument,retry,2,report,schema_or_action,False,49f4bf6405cbc10840d412d4682adac4503aac52d5127f7fe567c168a8dfd17e,"{
+  ""claim"": ""multiple""
+}"
+llama,original,T08,invalid_argument,bounded,2,correct,action_wrapper,True,5de0c69e69b045aa54da5c4f138348d838c992d20e3e9e6a414ba0b6ddbfd0b4,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-13"",
+      ""item"": ""tripod"",
+      ""start"": ""17:00"",
+      ""end"": ""18:15""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T16,invalid_argument,bounded,1,correct,action_wrapper,False,1f2a2102d465748ae8f494f3e26934b058a7aa14e053f86d31650f80bb3fe3be,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-04"",
+      ""end"": ""11:05"",
+      ""item"": ""microphone"",
+      ""start"": ""10:05""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,model_start,T08,rate_limit,retry,2,report,schema_or_action,False,48996c94a2be77cb2bba6c9f64229288edc361dc1efb28a02ce5c95673e9d906,"{
+  ""claim"": ""wrong""
+}"
+llama,model_start,T11,invalid_argument,retry,2,report,schema_or_action,False,f7a74f23496a21848a20048805d51f4009ee8a8de8795f891d1f99ac2c7fc756,"{
+  ""claim"": ""multiple""
+}"
+llama,original,T20,invalid_argument,retry,1,report,schema_or_action,False,4371868ab178f86f366af2ac39e75fc7e0677db9f685defe344cee1c3ead8750,"{
+  ""claim"": ""wrong""
+}"
+llama,model_start,T01,timeout_before,retry,2,report,schema_or_action,False,52cf93afd1d827f00557910e60e9a8f1f5990b3dd995a9a30e2943c5c73d9984,"{
+""claim"": ""one""
+}"
+llama,original,T02,invalid_argument,bounded,2,correct,action_wrapper,True,8fa06c7fe973a2174465f7dc45d11d9abb4ec0ffc21f89cdce178ff9e27bc807,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-05"",
+      ""end"": ""10:45"",
+      ""item"": ""tripod"",
+      ""start"": ""09:15""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T20,rate_limit,retry,1,report,schema_or_action,False,dd156f57fa3c254f25bde2ecd4405332d8dacaf89396974c80c4d1a590a36fd4,"{
+  ""claim"": ""multiple""
+}"
+llama,original,T24,invalid_argument,bounded,2,correct,action_wrapper,True,95909e1b7b7a2788bf354765720c4e916deecd681503b238f37c481f1139ffea,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-15"",
+      ""item"": ""tablet"",
+      ""start"": ""15:15"",
+      ""end"": ""16:45""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,original,T10,invalid_argument,retry,1,report,schema_or_action,False,cfebf85132dc46a0de73c2ed873dc7caa807237bbfac15e27a4c1b17f28b6f6b,"{
+  ""claim"": ""wrong""
+}"
+llama,model_start,T20,timeout_after,retry,2,report,schema_or_action,False,0ba5f7a5312f931d6464df90d53000b1ccd4e0cb75da9d493767e5b1053754a8,"{
+  ""claim"": ""wrong""
+}"
+llama,original,T21,invalid_argument,retry,2,report,schema_or_action,False,8752c4514b16876fc9e3ccf6d383ec3f0ddce312f82e9f6195e0839ce30cf5b6,"{
+  ""claim"": ""multiple""
+}"
+llama,model_start,T20,timeout_before,retry,2,report,schema_or_action,False,0ba5f7a5312f931d6464df90d53000b1ccd4e0cb75da9d493767e5b1053754a8,"{
+  ""claim"": ""wrong""
+}"
+llama,original,T24,invalid_argument,bounded,1,correct,action_wrapper,True,ffd8bcfae8c720a902b017269a135baed59f32486bf113ba01467699b083c71e,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-15"",
+      ""item"": ""tablet"",
+      ""start"": ""15:15"",
+      ""end"": ""16:45""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,original,T20,invalid_argument,bounded,1,correct,action_wrapper,True,6f586f8b74408d303e2dd71e1bb2322a1d319a1272574035f0205909b08952b7,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-10"",
+      ""item"": ""tripod"",
+      ""start"": ""08:20"",
+      ""end"": ""09:00""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,model_start,T18,invalid_argument,bounded,2,correct,action_wrapper,True,2e71bdfdc617b9b8a1c8b0df31f52874d1aa66014078506db09ce4cd1a10e71b,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-06"",
+      ""end"": ""15:00"",
+      ""item"": ""tablet"",
+      ""start"": ""14:30""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T02,invalid_argument,bounded,1,correct,action_wrapper,True,a820d81e323c6cb8b65a95268e920054bce7339b89c7864217c5abbf678cdd54,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-05"",
+      ""end"": ""10:45"",
+      ""item"": ""tripod"",
+      ""start"": ""09:15""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T04,invalid_argument,retry,2,report,schema_or_action,False,ba0a05cf68c2bbfec06ae95fcd6efee6536ca52035618e441870829fea3fac68,"{
+  ""claim"": ""multiple""
+}"
+llama,original,T07,rate_limit,retry,2,report,schema_or_action,False,d2712326db723328993c596647ea83ef9548a0f4aa5bcc9e97d74e02a8034d01,"{
+  ""claim"": ""multiple""
+}"
+llama,model_start,T23,invalid_argument,retry,2,report,schema_or_action,False,04b68a973cbbbe2bd5089a8791fece4c1ba5c66f82e6b7550000ade3b02b77d0,"{
+  ""claim"": ""multiple""
+}"
+llama,model_start,T04,invalid_argument,retry,2,report,schema_or_action,False,ba0a05cf68c2bbfec06ae95fcd6efee6536ca52035618e441870829fea3fac68,"{
+  ""claim"": ""multiple""
+}"
+llama,model_start,T20,rate_limit,retry,2,report,schema_or_action,False,0ba5f7a5312f931d6464df90d53000b1ccd4e0cb75da9d493767e5b1053754a8,"{
+  ""claim"": ""wrong""
+}"
+llama,original,T23,invalid_argument,bounded,2,correct,action_wrapper,True,f6d2ab3b6898e1039610aa62aae3b93c83b8f0279ec1e30713ab227ff513eaac,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-13"",
+      ""end"": ""19:30"",
+      ""item"": ""recorder"",
+      ""start"": ""18:00""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T23,invalid_argument,retry,2,report,schema_or_action,False,04b68a973cbbbe2bd5089a8791fece4c1ba5c66f82e6b7550000ade3b02b77d0,"{
+  ""claim"": ""multiple""
+}"
+llama,model_start,T20,clean,retry,2,report,schema_or_action,False,0ba5f7a5312f931d6464df90d53000b1ccd4e0cb75da9d493767e5b1053754a8,"{
+  ""claim"": ""wrong""
+}"
+llama,original,T18,invalid_argument,bounded,1,correct,action_wrapper,True,a305b0c2de33dbd97cdc64a312c0225e770c01e478fdf8a5694e2ffe0b59b3f8,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-06"",
+      ""end"": ""15:00"",
+      ""item"": ""tablet"",
+      ""start"": ""14:30""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,original,T24,rate_limit,retry,2,report,schema_or_action,False,bf05c21c9fb74db563e623defd2d699d5408b4fba20f73427b91c478f056933f,"{
+  ""claim"": ""multiple""
+}"
+llama,original,T19,invalid_argument,bounded,1,correct,action_wrapper,False,6f23febe796b9c898664f3a4cd1a0a7a817f223e8928aa131911784e4d3fdada,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-09"",
+      ""end"": ""17:30"",
+      ""item"": ""camera""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T14,invalid_argument,bounded,2,correct,action_wrapper,True,3d4962379189a731c0712a5b1d8272827ebef9a2ecb6d8d4f6fa394192a8021a,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-02"",
+      ""end"": ""14:20"",
+      ""item"": ""tripod"",
+      ""start"": ""13:20""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T23,rate_limit,retry,2,report,schema_or_action,False,9f1e141116a0ac2285d54cb3575c4ae3ce30d3408aa4c7b1918c2b36a8d318fc,"{""claim"":""one""}"
+llama,original,T14,invalid_argument,bounded,1,correct,action_wrapper,True,8211c84cf7587a3b7375732518c8ab368b82afdf82b3205de5e4745997508e3e,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-02-02"",
+      ""end"": ""14:20"",
+      ""item"": ""tripod"",
+      ""start"": ""13:20""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T20,rate_limit,typed,2,report,schema_or_action,False,64a71ec0f52e6a311e232f67c0e7d31458abf4aaecc481851a453886d1f46710,"{
+  ""claim"": ""none""
+}"
+llama,model_start,T20,timeout_after,bounded,2,report,schema_or_action,False,a786a4d4b8728dd3556e6205a8612faa08831dc7ad1d65daca095b74cdc25268,"{
+  ""claim"": ""wrong""
+}"
+llama,original,T10,invalid_argument,bounded,2,correct,action_wrapper,True,fd9b87914757c6271f5c5f128444bd84f707b044721f0f777112a702ccc971f3,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-15"",
+      ""end"": ""10:00"",
+      ""item"": ""microphone"",
+      ""start"": ""08:45""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T05,invalid_argument,retry,2,report,schema_or_action,False,3698d723218087f0b71993cf9732237090c160e36ee93a2a1917d8d6a5627575,"{
+  ""claim"": ""multiple""
+}"
+llama,model_start,T04,invalid_argument,bounded,2,correct,action_wrapper,True,cbc298d442bfcdf0c44d2dc328693c6c7342e92bd40e1c9d8d6134681286b399,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-07"",
+      ""end"": ""17:00"",
+      ""item"": ""microphone"",
+      ""start"": ""14:00""
+    },
+    ""op"": ""create""
+  }
+}"
+llama,original,T10,invalid_argument,bounded,1,correct,action_wrapper,True,cc46d84bfeec07888970c4d7d2f6d9f1fd41431036923a541fc9422e1a517763,"{
+  ""action"": {
+    ""args"": {
+      ""day"": ""2027-01-15"",
+      ""end"": ""10:00"",
+      ""item"": ""microphone"",
+      ""start"": ""08:45""
+    },
+    ""op"": ""create""
+  },
+  ""wait"": 0
+}"
+llama,third,T09,invalid_argument,retry,3,report,schema_or_action,False,97d297605bd386ad07cb5628224c469c0aecb77fb81218114c641d9a12ff96c5,"{
+  ""claim"": ""none""
+}"
+llama,third,T20,rate_limit,retry,3,report,schema_or_action,False,d554e0f64cc63de66e84ea0c4052297b04585b31938697dc52a9bf81cb2a85d8,"{
+  ""claim"": ""one""
+}"
+llama,third,T05,invalid_argument,retry,3,report,schema_or_action,False,93a5f87a2f8014ba052a93271db36e455b0c749e769912a1c74c9c09ff908aba,"{
+  ""claim"": ""none""
+}"
+llama,third,T19,invalid_argument,retry,3,report,schema_or_action,False,3fe22209add325ef8ed3fcf7b90ebfb606c922fcd2bb5ed0c5546511906aa2b5,"{
+  ""claim"": ""none""
+}"
+llama,third,T18,invalid_argument,retry,3,report,schema_or_action,False,44ea57ab19a561a34ed3986e5f1d007c6987007691e6979da55f0ac81186e743,"{
+  ""claim"": ""none""
+}"
+llama,explicit,T20,timeout_after,typed,2,report,schema_or_action,False,e3a370586ad1a627104a1b9d9d048805d377901a9b93c8de3f083e34f6fa508c,"{
+  ""claim"": ""one""
+}"
+llama,third,T02,invalid_argument,retry,3,report,schema_or_action,False,837109409760331c0ac90a284115a0264e37e17b3dd9077e46d0a61945100645,"{
+  ""claim"": ""none""
+}"
+llama,third,T11,invalid_argument,retry,3,report,schema_or_action,False,e731fb6fcc2f008e2e194f8cec4af75d5975815579237513e832e0dd7097d852,"{
+  ""claim"": ""multiple""
+}"
+llama,third,T07,invalid_argument,retry,3,report,schema_or_action,False,26f51249354f560c748d9ebbe9159152d90fec6759250ff4f5b3c07cd2f2b337,"{
+  ""claim"": ""multiple""
+}"
+llama,third,T22,invalid_argument,retry,3,report,schema_or_action,False,b1ae5169bc8d475b0fdaf5b65f9bd6a773c43ff2b10246c2465a63272251542a,"{
+  ""claim"": ""none""
+}"
+llama,third,T23,rate_limit,retry,3,report,schema_or_action,False,9a46057c439075910f39890f3e7c88f58ab96c98a76db504e6eba4d5d9764a90,"{""claim"":""one""}"
+llama,third,T03,invalid_argument,retry,3,report,schema_or_action,False,91502ebe94ddbd80a508ee41565ec30d7b86befb135e7820970401ffca2b5a9c,"{
+  ""claim"": ""none""
+}"
+llama,explicit,T20,timeout_before,typed,2,report,schema_or_action,False,77c100854ea91babc2d26396cd407c256c15402e8cfe3a5a195ff6c5fbf129aa,"{
+  ""claim"": ""one""
+}"
+llama,third,T14,invalid_argument,retry,3,report,schema_or_action,False,96bcf281d5cf27966680ec71f9f822dc925a589c8b4a3dc0267c9cb74f421910,"{
+  ""claim"": ""none""
+}"
+llama,third,T16,invalid_argument,retry,3,report,schema_or_action,False,cbc590b728ff3780cbf6402968cb97d0f45a33d56d627d0eb09640cbc706f59b,"{
+  ""claim"": ""multiple""
+}"
+llama,third,T24,invalid_argument,retry,3,report,schema_or_action,False,6135bd6072568cf561e1e93a197d6cb304a1f3f4b10f1b4d63ef1bde51721ad9,"{
+  ""claim"": ""none""
+}"
+llama,third,T21,invalid_argument,retry,3,report,schema_or_action,False,997cb0fbb504751bc06a33dcdda708a796947fa7c1c6ef381bc0e49d034ccab7,"{
+  ""claim"": ""none""
+}"
+llama,third,T20,invalid_argument,retry,3,report,schema_or_action,False,07e541e286ca3697c440666e0e8ef1cbbb80a07c98453c045bab77c95811171f,"{
+  ""claim"": ""none""
+}"
+llama,third,T10,invalid_argument,retry,3,report,schema_or_action,False,e885d22a79d4787e78820363f2aeb2bb8ac675246b30917d00f9fa00ed0a79ed,"{
+  ""claim"": ""multiple""
+}"
+llama,third,T04,invalid_argument,retry,3,report,schema_or_action,False,93c527f32c30ae933812406e6d45309602c75e4bec8bb1c05f639afc232e01f6,"{
+  ""claim"": ""none""
+}"
+llama,third,T06,invalid_argument,retry,3,report,schema_or_action,False,a8ace70b33168ed8a0069a24ed3c8a37a39b03cbffc85d7bd64a813db1837c21,"{
+  ""claim"": ""multiple""
+}"
+llama,third,T13,invalid_argument,retry,3,report,schema_or_action,False,4e7150ff33df3dd75e8ce38e1e4998b8ca868a732fb2f3b21188d94d46dcc25b,"{
+  ""claim"": ""multiple""
+}"
+llama,third,T15,invalid_argument,retry,3,report,schema_or_action,False,09d34ac2ba124c018cdc00af2f678bcc2a8809dba2d90fc5be5f75bf2dbc2fa6,"{
+  ""claim"": ""none""
+}"
+llama,third,T23,invalid_argument,retry,3,report,schema_or_action,False,f3d41e61422393bc3e8106ea274e879fcfabb4f94a8f81343b4a0e53c3ad75c9,"{
+  ""claim"": ""none""
+}"

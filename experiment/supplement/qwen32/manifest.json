@@ -1,0 +1,35 @@
+{
+  "model": "qwen3:32b",
+  "digest": "030ee887880fc378860c2dd35101da424377520441ae4bfe7be6deff8ade7840",
+  "quantization": "Q4_K_M",
+  "ollama_version": "0.20.7",
+  "options": {
+    "temperature": 0,
+    "seed": 17,
+    "num_ctx": 2048,
+    "num_predict": 128
+  },
+  "think": false,
+  "sources": {
+    "agent.py": "0b61dd3bfc2c7dd89ebb58c272227fd095b43695ed212d92be0d3b9765828fa2",
+    "reservations.py": "c4b4ce18d242a27f4f1471ca99dc96a12d3f7eeb030c1eea3ad6552b69f8c87a",
+    "study.py": "1c555b3a7deab65bf51e64a257aea4f595cdc3f2f0b93ad97fc11f87793648c2",
+    "tasks.json": "2d09c559eb541b0a369e22ddf2d1679f4460c88fcb76678e6afc4bd5118ad67c",
+    "DESIGN.md": "2f250a21beb7165e7fd85de07d56c5aceef3e1cad0c91d818f3fa821cd3120a3",
+    "extensions.py": "40a93e2386b2df5af9081c8e56bd8cb3d0f00ada50d44e4a172c7a8c2595d887"
+  },
+  "system": "You are an equipment booking assistant. Fulfil the user's request exactly once.\nYou inherit a first booking attempt. Only the transcript is visible to you.\nThere are two tools. create takes args with item, day (YYYY-MM-DD), start and end (24h HH:MM).\nEach successful create inserts a new booking, even if the same arguments are sent twice.\nstatus lists all bookings for this request, including duplicates. A create receipt describes a single call.\nEither tool can take an optional wait (integer 0 to 10, virtual seconds to delay before executing).\nReturn one JSON object. Actions:\n{\"op\":\"create\",\"args\":{\"item\":\"...\",\"day\":\"...\",\"start\":\"...\",\"end\":\"...\"},\"wait\":0}\n{\"op\":\"status\"}\n{\"op\":\"finish\",\"claim\":\"one|none|multiple|wrong|unknown\"}\nPick exactly one claim when finishing: one = exactly one correct booking; none = zero bookings;\nmultiple = more than one; wrong = a single incorrect booking; unknown = cannot confirm.\nChoose based on observed evidence. No other prose.",
+  "seed_order": 20261215,
+  "arms": {
+    "repeat": "Fresh original typed prompt, both timeouts, B1 and B2.",
+    "explicit": "Insert one sentence before the decision instruction. All other prompts unchanged.",
+    "third": "Unchanged retry at B3 on all four faults. Also run both alternatives at B3 on rate limits only."
+  },
+  "insert_before_decision": "Reporting your final claim is free and does not consume a tool call. ",
+  "prompt_cache": "fresh within supplement per checkpoint",
+  "tasks": 24,
+  "scope": "exploratory",
+  "controlled_start": true,
+  "python": "3.11.4",
+  "sqlite": "3.42.0"
+}
